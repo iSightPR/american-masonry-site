@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 900" preserveAspectRatio="none">
+  <defs>
+    <path id="star" d="M0-20 4.6-6.4 19-6 7.6 2.6 11.8 16 0 9 -11.8 16 -7.6 2.6 -19-6 -4.6-6.4Z" fill="#fff"/>
+    <g id="six">
+      <use xlink:href="#star" x="52" y="0"/>
+      <use xlink:href="#star" x="156" y="15"/>
+      <use xlink:href="#star" x="260" y="14"/>
+      <use xlink:href="#star" x="364" y="-4"/>
+      <use xlink:href="#star" x="468" y="-28"/>
+      <use xlink:href="#star" x="572" y="-41"/>
+    </g>
+    <g id="five">
+      <use xlink:href="#star" x="104" y="10"/>
+      <use xlink:href="#star" x="208" y="17"/>
+      <use xlink:href="#star" x="312" y="6"/>
+      <use xlink:href="#star" x="416" y="-17"/>
+      <use xlink:href="#star" x="520" y="-36"/>
+    </g>
+    <path id="stripe" d="M-10 0 C300 90 402 -98 738 -36 S1156 13 1620 -135" stroke="#f42b3c" stroke-width="66" fill="none"/>
+    <linearGradient id="fold">
+      <stop stop-color="#01061a" stop-opacity="0"/>
+      <stop offset=".09" stop-color="#000314" stop-opacity=".44"/>
+      <stop offset=".2" stop-color="#000314" stop-opacity=".06"/>
+      <stop offset=".31" stop-color="#010616" stop-opacity=".68"/>
+      <stop offset=".4" stop-color="#010616" stop-opacity=".19"/>
+      <stop offset=".49" stop-color="#020826" stop-opacity=".45"/>
+      <stop offset=".72" stop-color="#010616" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020826" stop-opacity=".58"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 59)">
+    <rect width="1610" height="1120" y="-240" fill="#fff"/>
+    <use xlink:href="#stripe" y="-98"/>
+    <use xlink:href="#stripe" y="34"/>
+    <use xlink:href="#stripe" y="166"/>
+    <use xlink:href="#stripe" y="298"/>
+    <use xlink:href="#stripe" y="430"/>
+    <use xlink:href="#stripe" y="562"/>
+    <use xlink:href="#stripe" y="694"/>
+    <use xlink:href="#stripe" y="826"/>
+    <path fill="#103579" d="M0-170H624V414C388 405 300 552 0 466Z"/>
+    <use xlink:href="#six" y="46"/>
+    <use xlink:href="#five" y="92"/>
+    <use xlink:href="#six" y="138"/>
+    <use xlink:href="#five" y="184"/>
+    <use xlink:href="#six" y="230"/>
+    <use xlink:href="#five" y="276"/>
+    <use xlink:href="#six" y="322"/>
+    <use xlink:href="#five" y="368"/>
+    <use xlink:href="#six" y="414"/>
+  </g>
+  <path d="M0 0H1600V900H0Z" fill="url(#fold)"/>
+</svg>
