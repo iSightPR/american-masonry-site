@@ -62,6 +62,12 @@
   let header, mark, resize, queued = false;
   function compact() {
     if (!header) return;
+    if (header.matches('.am-header')) {
+      // Hold the current state between thresholds, including on scroll reversal.
+      if (window.scrollY > 44) header.toggleAttribute('data-small', true);
+      else if (window.scrollY < 16) header.toggleAttribute('data-small', false);
+      return;
+    }
     const small = window.scrollY > 24;
     if (small === header.hasAttribute('data-small')) return;
     if (header.dataset.brandBar === 'dock') {
@@ -104,6 +110,12 @@
       const link = bar.querySelector(brandSelector);
       if (!link || !link.offsetWidth || !bar.offsetWidth) continue;
       header = bar;
+      // American Masonry owns its transforms in CSS. Skip generic sizing and observers.
+      if (bar.matches('.am-header')) {
+        mark = link;
+        compact();
+        break;
+      }
       const tall = link.querySelector('.happy-logo,.delta-header-logo,.mh-logo,.vt-brand-mark,.mm-brand img,.nlc-brand img,.ev-brand img,.bob-brand img,.qga-smoot .qga-brand img');
       mark = tall || link;
       const style = getComputedStyle(bar);
