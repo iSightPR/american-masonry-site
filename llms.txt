@@ -18,7 +18,7 @@ Services: Concrete, Custom Water Features, Stone, Block, Brick and Custom Tile.
 
 Service areas: Yuma, Foothills, Wellton, Somerton and San Luis in Arizona.
 
-The project gallery and pour photos show customer-provided work. The project brief prepares a text draft for the visitor to review and send.
+The project gallery and pour photos show customer-provided work. Visitors can send an estimate request using the project brief.
 
 The form requires your name, project location, service and project details. A good time to call is optional. The preview stays on your device. The form does not send the message, book a visit or save anything to a server.
 
@@ -38,7 +38,7 @@ Call Will at 928-257-8584 (Cell) to discuss your project. Free Estimates.
 
 ### What information can I include in the project brief?
 
-You can enter your name, project location, service, an optional good time to call and project details. The form prepares a text draft for you to review and send.
+Include your name, callback number, project location, service and project details. You can also suggest a good time to call.
 
 ### Does American Masonry pour concrete in Yuma?
 
@@ -50,8 +50,8 @@ American Masonry offers residential stonework, block work, brickwork and custom 
 
 ### How do I send my project brief to Will?
 
-Select “Prepare project brief” to preview your draft on your device. Choose “Open text message” to review and send it to Will at 928-257-8584, or “Copy brief” to paste it elsewhere. Nothing is sent automatically.
+Select “Send estimate request” and wait for confirmation that your request was saved.
 
 ### Can I schedule a site visit through the form?
 
-No. The form only prepares a draft. Call Will at 928-257-8584 to arrange a site visit.
+The form requests an estimate. Call Will at 928-257-8584 to arrange a site visit.
